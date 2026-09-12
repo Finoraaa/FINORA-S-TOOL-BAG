@@ -147,25 +147,147 @@ export const translations: Record<Language, Record<string, string>> = {
     'tools.title_accent': 'KATALOĞU',
     'tools.launch': 'ARACI BAŞLAT',
 
-    // QR Code Tool
+    // QR Code Studio
     'qr.title': 'QR KOD',
-    'qr.title_accent': 'OLUŞTURUCU',
-    'qr.desc': 'URL, metin, e-posta veya telefon numarası için anında QR kod oluşturun.',
-    'qr.input_type': 'GİRDİ TÜRÜ',
+    'qr.title_accent': 'STÜDYOSU',
+    'qr.desc': 'Abonelik ücreti yok, sınır yok! Renk gradyanları, özel desenler, logo ve çerçevelerle %100 özelleştirilebilir profesyonel QR kodlar oluşturun.',
+    'qr.badge': 'PRO STUDIO • %100 ÜCRETSİZ',
+    'qr.tab_content': 'İçerik',
+    'qr.tab_style': 'Desen & Şekil',
+    'qr.tab_colors': 'Renkler & Gradyan',
+    'qr.tab_logo': 'Logo & İkon',
+    'qr.tab_frame': 'Çerçeve & CTA',
+    'qr.tab_presets': 'Hazır Temalar',
+
+    // Content types
+    'qr.input_type': 'VERİ TÜRÜ',
+    'qr.type_url': 'URL / Web',
+    'qr.type_text': 'Metin / Not',
+    'qr.type_wifi': 'Wi-Fi Ağı',
+    'qr.type_vcard': 'Kartvizit (vCard)',
+    'qr.type_email': 'E-posta',
+    'qr.type_phone': 'Telefon / SMS',
+    'qr.type_social': 'Sosyal Medya',
+    'qr.type_crypto': 'Kripto Cüzdan',
+
+    // WiFi fields
+    'qr.wifi_ssid': 'Ağ Adı (SSID)',
+    'qr.wifi_password': 'Ağ Şifresi',
+    'qr.wifi_encryption': 'Şifreleme Türü',
+    'qr.wifi_hidden': 'Gizli Ağ',
+    'qr.wifi_none': 'Şifresiz (Açık)',
+
+    // vCard fields
+    'qr.vcard_fn': 'Ad Soyad',
+    'qr.vcard_org': 'Şirket / Organizasyon',
+    'qr.vcard_title': 'Unvan / Görev',
+    'qr.vcard_phone': 'Telefon Numarası',
+    'qr.vcard_email': 'E-posta Adresi',
+    'qr.vcard_url': 'Web Sitesi',
+
+    // Email fields
+    'qr.email_to': 'Alıcı E-posta',
+    'qr.email_subject': 'Konu',
+    'qr.email_body': 'İleti / Mesaj',
+
+    // Phone & SMS fields
+    'qr.phone_number': 'Telefon Numarası',
+    'qr.sms_message': 'SMS Mesajı (İsteğe bağlı)',
+
+    // Social fields
+    'qr.social_platform': 'Platform',
+    'qr.social_handle': 'Kullanıcı Adı / Numara',
+
+    // Crypto fields
+    'qr.crypto_coin': 'Kripto Para',
+    'qr.crypto_address': 'Cüzdan Adresi',
+    'qr.crypto_amount': 'Miktar (İsteğe bağlı)',
+
+    // Style & Dots
+    'qr.dot_style': 'GÖVDE NOKTA DESENİ',
+    'qr.dot_square': 'Klasik Kare',
+    'qr.dot_dots': 'Dairesel Noktalar',
+    'qr.dot_rounded': 'Yumuşak Kareler',
+    'qr.dot_smooth': 'Sıvı / Akışkan',
+    'qr.dot_diamond': 'Elmas Kristal',
+    'qr.dot_star': 'Yıldız',
+
+    // Eyes (Finder patterns)
+    'qr.eye_frame': 'GÖZ ÇERÇEVESİ (DIŞ)',
+    'qr.eye_pupil': 'GÖZ BEBEĞİ (İÇ)',
+    'qr.eye_square': 'Kare',
+    'qr.eye_rounded': 'Yuvarlatılmış',
+    'qr.eye_circle': 'Daire',
+    'qr.eye_diamond': 'Elmas',
+
+    // Colors
+    'qr.fg_color': 'Ön Plan Rengi',
+    'qr.fg_color_2': 'İkinci Gradyan Rengi',
+    'qr.gradient_mode': 'Gradyan Türü',
+    'qr.grad_none': 'Düz Renk (Tek)',
+    'qr.grad_linear_lr': 'Yatay Gradyan (Sol-Sağ)',
+    'qr.grad_linear_tb': 'Dikey Gradyan (Üst-Alt)',
+    'qr.grad_linear_diag': 'Çapraz Gradyan',
+    'qr.grad_radial': 'Radyal (Merkezden Dışa)',
+    'qr.bg_color': 'Arka Plan Rengi',
+    'qr.bg_transparent': 'Şeffaf Arka Plan (PNG/SVG)',
+    'qr.custom_eye_colors': 'Göz Renklerini Ayrı Belirle',
+    'qr.eye_frame_color': 'Göz Çerçevesi Rengi',
+    'qr.eye_pupil_color': 'Göz Bebeği Rengi',
+
+    // Logo
+    'qr.logo_upload': 'Özel Logo Yükle',
+    'qr.logo_upload_desc': 'PNG, SVG veya JPG (Maks 5MB)',
+    'qr.logo_choose_preset': 'veya Hazır İkon Seçin',
+    'qr.logo_remove': 'Logoyu Kaldır',
+    'qr.logo_scale': 'Logo Boyutu',
+    'qr.logo_shape': 'Logo Arka Plan Şekli',
+    'qr.shape_circle': 'Daire',
+    'qr.shape_rounded': 'Yuvarlak Kare',
+    'qr.shape_square': 'Kare',
+    'qr.shape_none': 'Arka Plansız',
+    'qr.logo_bg_color': 'Logo Zemin Rengi',
+    'qr.logo_padding': 'Logo Dolgusu (Padding)',
+
+    // Frame
+    'qr.frame_style': 'ÇERÇEVE STİLİ',
+    'qr.frame_none': 'Çerçevesiz (Sade QR)',
+    'qr.frame_bottom': 'Alt Banner (Scan Me)',
+    'qr.frame_top': 'Üst Banner',
+    'qr.frame_badge': 'Modern Rozet',
+    'qr.frame_polaroid': 'Polaroid Kart',
+    'qr.frame_text': 'Çerçeve Yazısı',
+    'qr.frame_color': 'Çerçeve Rengi',
+    'qr.frame_text_color': 'Yazı Rengi',
+
+    // Presets
+    'qr.preset_cyberpunk': 'Cyberpunk Neon',
+    'qr.preset_midnight': 'Midnight Ocean',
+    'qr.preset_sunset': 'Sunset Glow',
+    'qr.preset_gold': 'Golden Luxury',
+    'qr.preset_sakura': 'Sakura Rose',
+    'qr.preset_mono': 'Monochrome Pro',
+    'qr.preset_matrix': 'Matrix Hacker',
+    'qr.preset_amethyst': 'Amethyst Neon',
+
+    // Export & Actions
     'qr.input_label': 'İÇERİK',
-    'qr.type_url': 'URL',
-    'qr.type_text': 'METİN',
-    'qr.type_email': 'E-POSTA',
-    'qr.type_phone': 'TELEFON',
     'qr.placeholder_text': 'QR koda dönüştürülecek metni yazın...',
-    'qr.generate': 'QR KOD OLUŞTUR',
+    'qr.generate': 'QR KODU OLUŞTUR',
     'qr.generating': 'OLUŞTURULUYOR...',
     'qr.generated': 'QR KOD HAZIR',
-    'qr.download': 'PNG İNDİR',
-    'qr.preview_placeholder': 'QR kodunuz burada görünecek...',
-    'qr.error_empty': 'Lütfen bir değer girin.',
-    'qr.error_generate': 'QR kod oluşturulurken bir hata oluştu.',
-    'qr.info_text': 'QR kodlar yüksek hata düzeltme seviyesi (H) ile oluşturulur. Tüm işlemler tarayıcınızda gerçekleşir, verileriniz hiçbir sunucuya gönderilmez.',
+    'qr.download_png': 'PNG İNDİR',
+    'qr.download_svg': 'SVG VEKTÖR İNDİR',
+    'qr.download_hd': '2048px BASKI İNDİR',
+    'qr.download_jpeg': 'JPEG İNDİR',
+    'qr.download_webp': 'WEBP İNDİR',
+    'qr.copy_image': 'PANOYA KOPYALA',
+    'qr.copied_image': 'GÖRSEL KOPYALANDI!',
+    'qr.preview_placeholder': 'QR kodunuz burada anlık olarak görünecek...',
+    'qr.error_empty': 'Lütfen geçerli bir içerik girin.',
+    'qr.error_generate': 'QR kod oluşturulurken bir hata meydana geldi.',
+    'qr.info_text': '%100 Ücretsiz & Gizlilik Odaklı: Hiçbir veri sunucuya gitmez, doğrudan tarayıcınızda çizilir. Logo eklendiğinde dahi kusursuz okunabilirlik için H seviyesi hata düzeltme kullanılır.',
+    'qr.contrast_warning': 'Dikkat: Ön plan ve arka plan renkleri birbirine çok yakın. Telefon kameralarının okuyabilmesi için yüksek kontrast önerilir.',
 
     // Pomodoro Tool
     'pomodoro.title': 'POMODORO',
@@ -575,25 +697,147 @@ export const translations: Record<Language, Record<string, string>> = {
     'tools.title_accent': 'CATALOG',
     'tools.launch': 'LAUNCH TOOL',
 
-    // QR Code Tool
+    // QR Code Studio
     'qr.title': 'QR CODE',
-    'qr.title_accent': 'GENERATOR',
-    'qr.desc': 'Instantly generate QR codes for URLs, text, email, or phone numbers.',
-    'qr.input_type': 'INPUT TYPE',
+    'qr.title_accent': 'STUDIO',
+    'qr.desc': 'No subscriptions, no limits! Create 100% customizable professional QR codes with color gradients, custom patterns, logos, and frames.',
+    'qr.badge': 'PRO STUDIO • 100% FREE',
+    'qr.tab_content': 'Content',
+    'qr.tab_style': 'Pattern & Style',
+    'qr.tab_colors': 'Colors & Gradient',
+    'qr.tab_logo': 'Logo & Icon',
+    'qr.tab_frame': 'Frame & CTA',
+    'qr.tab_presets': 'Presets',
+
+    // Content types
+    'qr.input_type': 'DATA TYPE',
+    'qr.type_url': 'URL / Web',
+    'qr.type_text': 'Text / Note',
+    'qr.type_wifi': 'Wi-Fi Network',
+    'qr.type_vcard': 'Contact (vCard)',
+    'qr.type_email': 'Email',
+    'qr.type_phone': 'Phone / SMS',
+    'qr.type_social': 'Social Media',
+    'qr.type_crypto': 'Crypto Wallet',
+
+    // WiFi fields
+    'qr.wifi_ssid': 'Network Name (SSID)',
+    'qr.wifi_password': 'Password',
+    'qr.wifi_encryption': 'Encryption Type',
+    'qr.wifi_hidden': 'Hidden Network',
+    'qr.wifi_none': 'None (Open)',
+
+    // vCard fields
+    'qr.vcard_fn': 'Full Name',
+    'qr.vcard_org': 'Company / Organization',
+    'qr.vcard_title': 'Job Title',
+    'qr.vcard_phone': 'Phone Number',
+    'qr.vcard_email': 'Email Address',
+    'qr.vcard_url': 'Website URL',
+
+    // Email fields
+    'qr.email_to': 'Recipient Email',
+    'qr.email_subject': 'Subject',
+    'qr.email_body': 'Message Body',
+
+    // Phone & SMS fields
+    'qr.phone_number': 'Phone Number',
+    'qr.sms_message': 'SMS Text (Optional)',
+
+    // Social fields
+    'qr.social_platform': 'Platform',
+    'qr.social_handle': 'Username / Handle',
+
+    // Crypto fields
+    'qr.crypto_coin': 'Cryptocurrency',
+    'qr.crypto_address': 'Wallet Address',
+    'qr.crypto_amount': 'Amount (Optional)',
+
+    // Style & Dots
+    'qr.dot_style': 'BODY DOT PATTERN',
+    'qr.dot_square': 'Classic Square',
+    'qr.dot_dots': 'Circular Dots',
+    'qr.dot_rounded': 'Smooth Rounded',
+    'qr.dot_smooth': 'Fluid / Liquid',
+    'qr.dot_diamond': 'Diamond Crystal',
+    'qr.dot_star': 'Star',
+
+    // Eyes (Finder patterns)
+    'qr.eye_frame': 'EYE FRAME (OUTER)',
+    'qr.eye_pupil': 'EYE PUPIL (INNER)',
+    'qr.eye_square': 'Square',
+    'qr.eye_rounded': 'Rounded',
+    'qr.eye_circle': 'Circle',
+    'qr.eye_diamond': 'Diamond',
+
+    // Colors
+    'qr.fg_color': 'Foreground Color',
+    'qr.fg_color_2': 'Secondary Gradient Color',
+    'qr.gradient_mode': 'Gradient Style',
+    'qr.grad_none': 'Solid (Single)',
+    'qr.grad_linear_lr': 'Horizontal (Left-Right)',
+    'qr.grad_linear_tb': 'Vertical (Top-Bottom)',
+    'qr.grad_linear_diag': 'Diagonal',
+    'qr.grad_radial': 'Radial (Center Out)',
+    'qr.bg_color': 'Background Color',
+    'qr.bg_transparent': 'Transparent Background (PNG/SVG)',
+    'qr.custom_eye_colors': 'Custom Eye Colors',
+    'qr.eye_frame_color': 'Eye Frame Color',
+    'qr.eye_pupil_color': 'Eye Pupil Color',
+
+    // Logo
+    'qr.logo_upload': 'Upload Custom Logo',
+    'qr.logo_upload_desc': 'PNG, SVG, or JPG (Max 5MB)',
+    'qr.logo_choose_preset': 'or Select a Built-in Icon',
+    'qr.logo_remove': 'Remove Logo',
+    'qr.logo_scale': 'Logo Size',
+    'qr.logo_shape': 'Logo Background Shape',
+    'qr.shape_circle': 'Circle',
+    'qr.shape_rounded': 'Rounded Square',
+    'qr.shape_square': 'Square',
+    'qr.shape_none': 'Transparent (No Background)',
+    'qr.logo_bg_color': 'Logo Background Color',
+    'qr.logo_padding': 'Logo Padding',
+
+    // Frame
+    'qr.frame_style': 'FRAME STYLE',
+    'qr.frame_none': 'No Frame (Clean QR)',
+    'qr.frame_bottom': 'Bottom Banner (Scan Me)',
+    'qr.frame_top': 'Top Banner',
+    'qr.frame_badge': 'Modern Badge',
+    'qr.frame_polaroid': 'Polaroid Card',
+    'qr.frame_text': 'Frame Text',
+    'qr.frame_color': 'Frame Color',
+    'qr.frame_text_color': 'Text Color',
+
+    // Presets
+    'qr.preset_cyberpunk': 'Cyberpunk Neon',
+    'qr.preset_midnight': 'Midnight Ocean',
+    'qr.preset_sunset': 'Sunset Glow',
+    'qr.preset_gold': 'Golden Luxury',
+    'qr.preset_sakura': 'Sakura Rose',
+    'qr.preset_mono': 'Monochrome Pro',
+    'qr.preset_matrix': 'Matrix Hacker',
+    'qr.preset_amethyst': 'Amethyst Neon',
+
+    // Export & Actions
     'qr.input_label': 'CONTENT',
-    'qr.type_url': 'URL',
-    'qr.type_text': 'TEXT',
-    'qr.type_email': 'EMAIL',
-    'qr.type_phone': 'PHONE',
     'qr.placeholder_text': 'Type text to convert to QR code...',
     'qr.generate': 'GENERATE QR CODE',
     'qr.generating': 'GENERATING...',
     'qr.generated': 'QR CODE READY',
-    'qr.download': 'DOWNLOAD PNG',
-    'qr.preview_placeholder': 'Your QR code will appear here...',
-    'qr.error_empty': 'Please enter a value.',
-    'qr.error_generate': 'An error occurred while generating QR code.',
-    'qr.info_text': 'QR codes are generated with high error correction level (H). All processing happens in your browser, your data is never sent to any server.',
+    'qr.download_png': 'DOWNLOAD PNG',
+    'qr.download_svg': 'DOWNLOAD VECTOR SVG',
+    'qr.download_hd': 'DOWNLOAD 2048px PRINT',
+    'qr.download_jpeg': 'DOWNLOAD JPEG',
+    'qr.download_webp': 'DOWNLOAD WEBP',
+    'qr.copy_image': 'COPY IMAGE',
+    'qr.copied_image': 'IMAGE COPIED!',
+    'qr.preview_placeholder': 'Your QR code will appear here in real-time...',
+    'qr.error_empty': 'Please enter valid content.',
+    'qr.error_generate': 'An error occurred while generating the QR code.',
+    'qr.info_text': '100% Free & Private: No data is sent to servers, rendered directly in your browser. Error correction level H is used to ensure perfect scannability even with custom logos.',
+    'qr.contrast_warning': 'Caution: Foreground and background colors are very close in brightness. High contrast is recommended for phone cameras to scan reliably.',
 
     // Pomodoro Tool
     'pomodoro.title': 'POMODORO',
